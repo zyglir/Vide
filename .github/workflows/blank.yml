@@ -1,3 +1,0 @@
-git init && git add -A && git commit -m init && git branch -M main
-git remote add origin https://github.com/zyglir/applipascher.git
-git push -u origin main
